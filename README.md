@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I'm Shuhrat, a Computer Science student in Singapore and  a strong interest in software engineering, cybersecurity, and emerging technologies.
+
+I enjoy learning how systems work, solving technical problems, and creating practical projects.
+
+My current focus is on Python, web development, databases, security fundamentals and cybersecurity.
+
+I'm continuously building my skills and working toward a future career in tech.
