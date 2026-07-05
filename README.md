@@ -39,7 +39,7 @@ Available full-time **immediately** · Eligible for **EP / S Pass** sponsorship.
 | [Grade Management API](https://github.com/shakhsg/grade-api) | Python · Flask · REST | Full CRUD REST API with input validation and JSON error handling |
 | [Job Search Assistant](https://github.com/shakhsg/job-search-assistant) | Python · Flask · SQLite · AI | AI-powered job tracker with application management and status tracking |
 | [Quiz App](https://github.com/shakhsg/quiz-app) | Python · Flask · Auth | Full auth system: login, email verification, session management |
-| [Password Generator](https://shakhsg.github.io/Password-Generator/) | Python · Regex | Entropy-based strength checker with NIST-compliant generation |
+| [Password Generator](https://shakhsg.github.io/password-generator/) | Python · Regex | Entropy-based strength checker with NIST-compliant generation |
 
 ---
 
