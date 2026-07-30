@@ -42,7 +42,7 @@
 
 ## 📫 Let's Connect
 
-[![Email](https://img.shields.io/badge/Email-shukhratmirzaev%40gmail.com-red?logo=gmail)](mailto:mirzayevshuhrat37@gmail.com)
+[![Email](https://img.shields.io/badge/Email-mirzayevshuhrat37%40gmail.com-red?logo=gmail)](mailto:mirzayevshuhrat37@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://sg.linkedin.com/in/shuhrat-mirzaev-3107723a2)
 [![GitHub](https://img.shields.io/badge/GitHub-shakhsg-black?logo=github)](https://github.com/shakhsg)
 
