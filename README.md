@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Shukhrat Mirzaev (Shakh)
 
 [![GitHub followers](https://img.shields.io/github/followers/shakhsg?style=social)](https://github.com/shakhsg)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shuhrat--mirzaev-blue?logo=linkedin)](https://sg.linkedin.com/in/shuhrat-mirzaev-3107723a2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shuhrat--mirzaev-blue?logo=linkedin)](https://sg.linkedin.com/in/shukhratmirzaev-cs)
 [![Location](https://img.shields.io/badge/Location-Singapore-red?logo=googlemaps)](https://maps.google.com/?q=Singapore)
 
 🎓 **BSc Computing Science with Software Development** @ University of East Anglia (Amity, Singapore) — Graduating 2026
@@ -43,7 +43,7 @@
 ## 📫 Let's Connect
 
 [![Email](https://img.shields.io/badge/Email-mirzayevshuhrat37%40gmail.com-red?logo=gmail)](mailto:mirzayevshuhrat37@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://sg.linkedin.com/in/shuhrat-mirzaev-3107723a2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://sg.linkedin.com/in/shukhratmirzaev-cs)
 [![GitHub](https://img.shields.io/badge/GitHub-shakhsg-black?logo=github)](https://github.com/shakhsg)
 
 ---
