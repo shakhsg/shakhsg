@@ -1,10 +1,40 @@
 <div align="center">
+<h1 align="center">Shukhrat Mirzaev</h1>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3864,100:2F81F7&height=170&section=header&text=Shukhrat%20Mirzaev&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Python%20%C2%B7%20FastAPI%20%C2%B7%20React&descAlignY=57&descSize=15" alt="Shukhrat Mirzaev banner" />
+<p align="center">
+  <b>Full-stack developer</b> · Singapore<br>
+  <sub>I build web apps — and I read them the way a blue teamer would.</sub>
+</p>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=680&lines=Full-Stack+Developer+based+in+Singapore+%F0%9F%87%B8%F0%9F%87%AC;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+SQL;Building+secure%2C+AI-powered+web+applications+%F0%9F%9A%80;Cybersecurity+enthusiast+with+Cisco+certification+%F0%9F%94%90" alt="Typing SVG" /></a>
+I'm Shukhrat, a Computing Science graduate (UEA, 2:1) based in Singapore. I build full-stack products with Python and React, and I'm spending more of my time on the other side of the stack: logs, network traffic, and how systems actually break. This profile is me, written the way I'd write a detection rule.
 
 &nbsp;
+```yaml
+title: Full-Stack Developer Operating in Singapore
+status: open-to-work
+description: >
+  Builds production web apps with Python and React, with security
+  baked in rather than bolted on. Currently going deeper into
+  blue team: SOC Level 1.
+logsource:
+  product: github
+  service: profile
+detection:
+  developer:
+    languages: [Python, TypeScript, JavaScript, SQL]
+    stack: [FastAPI, Flask, React, Tailwind, SQLite]
+  security:
+    mindset: [OWASP Top 10, auth hardening, phishing analysis]
+    in_progress: SOC Level 1
+  selection: developer and security
+  condition: selection
+falsepositives:
+  - Recruiters looking for a full-stack developer
+  - Teams that also care how their app gets attacked
+level: high
+```
 
 [![Profile Views](https://komarev.com/ghpvc/?username=shakhsg&label=Profile%20Views&color=2F81F7&style=flat)](https://github.com/shakhsg)
 [![GitHub Followers](https://img.shields.io/github/followers/shakhsg?style=flat&logo=github&color=2F81F7)](https://github.com/shakhsg?tab=followers)
@@ -16,8 +46,13 @@
 ---
 
 ### 👋 About Me
+### Now
 
 I'm a **Computing Science graduate** (BSc Hons, 2:1 — University of East Anglia, Singapore) who enjoys turning ideas into clean, production-ready software. I build full-stack applications that pair **Python backends** with **React frontends** and **LLM integrations** — with security baked in from the start.
+- **Building** — [SC Trading AI](https://github.com/shakhsg/sc-trading-ai), a real-time AI trading terminal
+- **Studying** — **SOC Level 1**: detection, log analysis, network traffic, incident response fundamentals
+- **Certified** — Cisco Introduction to Cybersecurity (Dec 2026)
+- **Next** — US Master's in Cybersecurity / Computer Science, Fall 2027
 
 - 🔭 Currently building **[SC Trading AI](https://github.com/shakhsg/sc-trading-ai)** — a real-time AI trading terminal
 - 🔐 Completed **Cisco's Introduction to Cybersecurity** (Cisco Networking Academy, Dec 2026)
@@ -28,6 +63,7 @@ I'm a **Computing Science graduate** (BSc Hons, 2:1 — University of East Angli
 ---
 
 ### 🛠 Tech Stack
+### Shipped
 
 <div align="center">
 
@@ -78,6 +114,7 @@ I'm a **Computing Science graduate** (BSc Hons, 2:1 — University of East Angli
 ### 🚀 Featured Projects
 
 | Project | Stack | What it does |
+| Project | What it does | Built with |
 |:--|:--|:--|
 | [**SC Trading AI**](https://github.com/shakhsg/sc-trading-ai) | `FastAPI` `React` `TypeScript` `Groq AI` `IBKR` | Real-time AI trading terminal with WebSocket streaming, live signals & Telegram alerts |
 | [**Job Search Copilot**](https://github.com/shakhsg/job-search-assistant) | `Flask` `SQLite` `Tailwind` `AI` | AI-powered job tracker with a scoring engine, resume generator & application pipeline |
@@ -85,24 +122,46 @@ I'm a **Computing Science graduate** (BSc Hons, 2:1 — University of East Angli
 | [**Grade Management API**](https://github.com/shakhsg/grade-api) | `Flask` `REST` | Full CRUD API for students, courses & grades with validation and structured responses |
 | [**Port Scanner**](https://github.com/shakhsg/port-scanner) | `Python` `Sockets` | Multi-threaded network port scanner with banner grabbing |
 | [**Password Generator**](https://github.com/shakhsg/password-generator) | `Python` `Rich` | Cryptographically secure password generator with entropy analysis |
+| **[SC Trading AI](https://github.com/shakhsg/sc-trading-ai)** | Real-time AI trading terminal — live signals over WebSockets, sub-second Telegram alerts | FastAPI · React · TypeScript · Groq · IBKR |
+| **[LinkSafe](https://github.com/shakhsg/linksafe-bot)** | Phishing checker + 24/7 Telegram bot flagging spoofed DBS / OCBC / SingPass links in under 2s | Python · Telegram Bot API |
+| **[Job Search Copilot](https://github.com/shakhsg/job-search-assistant)** | Scores roles against your profile and drafts applications; hashed auth, CSRF/SSRF protection, pytest suite | Flask · SQLite · Tailwind |
+| **[Grade API](https://github.com/shakhsg/grade-api)** | REST API for students, courses and grades with validation and structured responses | Flask · REST |
+| **[Port Scanner](https://github.com/shakhsg/port-scanner)** | Multi-threaded port scanner with banner grabbing | Python · sockets |
+| **[Password Generator](https://github.com/shakhsg/password-generator)** | Cryptographically secure passwords with entropy analysis | Python · Rich |
 
 ---
 
 ### 🎓 Certifications
+### Toolbox
 
 | Certification | Issuer | Issued | Details |
 |:--|:--|:--|:--|
 | 🛡️ **Introduction to Cybersecurity** | Cisco Networking Academy | Dec 2026 | Threats, attacks & vulnerabilities, online safety and organizational security · [Credential ID `3df56c4c…1252f0`](https://github.com/shakhsg) |
 | 💻 **Software Development Job Simulation** | Forage — Datacom | Dec 2026 | Code review, root-cause debugging and improvement planning |
+| | |
+|:--|:--|
+| **Languages** | Python · TypeScript · JavaScript · SQL |
+| **Backend** | FastAPI · Flask · REST · WebSockets |
+| **Frontend** | React · Tailwind CSS |
+| **Data & tools** | SQLite · Git · Linux CLI |
+| **AI** | Groq API · prompt engineering |
+| **Security** | OWASP Top 10 · auth hardening · phishing analysis |
+| **Learning** | SOC Level 1 — network traffic, log analysis, detection |
 
 ---
 
 ### 📊 GitHub Stats
+### Credentials
 
 <div align="center">
+| Certification | Issuer | Issued |
+|:--|:--|:--|
+| Introduction to Cybersecurity | Cisco Networking Academy | Dec 2026 |
+| Software Development Job Simulation | Forage × Datacom | Dec 2026 |
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=shakhsg&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakhsg&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+Cisco credential ID: `3df56c4c-a9cc-48bc-92d8-cf46731252f0`
 
 <br />
 
@@ -113,10 +172,12 @@ I'm a **Computing Science graduate** (BSc Hons, 2:1 — University of East Angli
 ---
 
 ### 🎯 What I'm Looking For
+### Elsewhere
 
 - 💼 **Software Engineering** roles in Singapore (EP / S Pass sponsorship)
 - 🧑‍💻 **Freelance** full-stack development work
 - 🎓 **US Master's** in Cybersecurity / Computer Science — Fall 2027 intake
+`mirzayevshuhrat37@gmail.com` · [LinkedIn](https://sg.linkedin.com/in/shukhratmirzaev-cs) · [GitHub](https://github.com/shakhsg)
 
 ---
 
@@ -137,3 +198,4 @@ I'm a **Computing Science graduate** (BSc Hons, 2:1 — University of East Angli
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:1F3864&height=100&section=footer)
 
 </div>
+<sub>Open to software engineering roles in Singapore (EP / S Pass sponsorship) and freelance full-stack work.</sub>
